@@ -1,0 +1,230 @@
+{
+  "heading": "G6_Context clues(MCQs)",
+  "topics": [
+    {
+      "heading": "Context clues(MCQs)",
+      "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": ["Read the sentence and determine the meaning of elusive.<br>The butterfly was elusive, fluttering away each time I tried to catch it."],
+    "options": [
+      { "text": "easy to see" },
+      { "text": "difficult to catch" },
+      { "text": "brightly coloured" },
+      { "text": "very small" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["What does vivid mean in the sentence?<br>She gave a vivid description of the festival, making us feel as if we were there."],
+    "options": [
+      { "text": "dull" },
+      { "text": "detailed and clear" },
+      { "text": "confusing" },
+      { "text": "short" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Determine the meaning of meagre.<br>After the long journey, they had only a meagre supply of food left."],
+    "options": [
+      { "text": "plentiful" },
+      { "text": "expensive" },
+      { "text": "fresh" },
+      { "text": "insufficient" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": ["The word in bold means “fearless.”<br>The knight showed <b>dauntless</b> courage in battle."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["What does conceal mean?<br>He tried to conceal the surprise gift behind his back."],
+    "options": [
+      { "text": "show" },
+      { "text": "drop" },
+      { "text": "hide" },
+      { "text": "wrap" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Determine the meaning of resilient.<br>Despite the heavy storm, the small plant remained resilient and stood upright."],
+    "options": [
+      { "text": "weak" },
+      { "text": "flexible and strong" },
+      { "text": "broken" },
+      { "text": "dry" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["The word in bold means “respectful.”<br>The students remained <b>reverent</b> during the national anthem."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["What does abrupt mean?<br>The movie ended abruptly, leaving the audience confused."],
+    "options": [
+      { "text": "suddenly" },
+      { "text": "happily" },
+      { "text": "loudly" },
+      { "text": "slowly" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["Determine the meaning of sombre.<br>The crowd grew sombre after hearing the sad news."],
+    "options": [
+      { "text": "cheerful" },
+      { "text": "serious and sad" },
+      { "text": "noisy" },
+      { "text": "excited" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["What does meticulous mean?<br>She was meticulous, checking every answer before submitting the test."],
+    "options": [
+      { "text": "careless" },
+      { "text": "attentive to detail" },
+      { "text": "hurried" },
+      { "text": "forgetful" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["Determine the meaning of perplexed.<br>He looked perplexed when the puzzle pieces would not fit together."],
+    "options": [
+      { "text": "confused" },
+      { "text": "angry" },
+      { "text": "satisfied" },
+      { "text": "sleepy" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["What does scarcity mean?<br>The scarcity of clean water forced villagers to walk miles each day."],
+    "options": [
+      { "text": "abundance" },
+      { "text": "supply" },
+      { "text": "purity" },
+      { "text": "shortage" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": ["Determine the meaning of tranquil.<br>The lake was tranquil at dawn, with no waves disturbing its surface."],
+    "options": [
+      { "text": "peaceful" },
+      { "text": "stormy" },
+      { "text": "deep" },
+      { "text": "cold" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["What does obscure mean?<br>The meaning of the ancient symbol remained obscure to the researchers."],
+    "options": [
+      { "text": "clear" },
+      { "text": "colourful" },
+      { "text": "unknown" },
+      { "text": "valuable" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["The word in bold means “quick.”<br>The <b>lethargic</b> turtle moved slowly across the path."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["What does generous mean?<br>She was generous, sharing her lunch with classmates who forgot theirs."],
+    "options": [
+      { "text": "selfish" },
+      { "text": "kind and giving" },
+      { "text": "hungry" },
+      { "text": "careless" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["Determine the meaning of imminent.<br>Dark clouds gathered, and a storm seemed imminent."],
+    "options": [
+      { "text": "distant" },
+      { "text": "unlikely" },
+      { "text": "about to happen" },
+      { "text": "harmless" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": ["Read the sentence and determine the meaning of coherent.<br>Her explanation was coherent, allowing everyone to understand the complex idea easily."],
+    "options": [
+      { "text": "confusing" },
+      { "text": "clear and logical" },
+      { "text": "brief" },
+      { "text": "incorrect" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["Choose the correct meaning of the word vernacular."],
+    "options": [
+      { "text": "a secret code language" },
+      { "text": "the everyday language spoken by people" },
+      { "text": "a difficult scientific language" },
+      { "text": "an ancient forgotten language" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": ["Read the sentence and identify the meaning of rectitude.<br>The principal was admired for her rectitude and honesty in handling school matters."],
+    "options": [
+      { "text": "weakness" },
+      { "text": "strict punishment" },
+      { "text": "moral correctness" },
+      { "text": "cleverness" }
+    ],
+    "answer": 2
+  }
+
+]
+
+
+
+
+    }
+  ]
+}
